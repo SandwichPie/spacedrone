@@ -1,0 +1,15 @@
+[
+	{
+        	"id": "air",
+        	"name": "Air",
+		"tile": ".",
+        	"flags": [ "null" ]
+	},
+
+	{
+        	"id": "wall",
+        	"name": "Wall",
+		"tile": "#",
+        	"flags": [ "impassible" ]
+	}
+]
